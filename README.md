@@ -152,6 +152,8 @@ Android Studio sẽ tự động tải các thư viện cần thiết.
 
 Mỗi bài học sẽ hiển thị tiêu đề và nội dung tương ứng được đọc từ file JSON.
 
+<img width="365" height="813" alt="image" src="https://github.com/user-attachments/assets/6d267add-ef98-4c5e-9d37-f87432f205a6" />
+
 ## Ưu điểm
 
 * Không cần cơ sở dữ liệu.
